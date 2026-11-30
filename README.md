@@ -60,6 +60,16 @@ SQL queries were used to explore business performance, including:
 ## 7. Power BI Dashboard
 
 An interactive Power BI dashboard was developed to present important business metrics and analytical findings.
+### Dashboard 1
+![Dashboard 1](PowerBI/Dashboard_1.png)
+
+### Dashboard 2
+![Dashboard 2](PowerBI/Dashboard_2.png)
+
+### Dashboard 3
+![Dashboard 3](PowerBI/Dashboard_3.png)
+
+For detailed dashboard information, Visit the [PowerBI folder](PowerBI/).
 
 Dashboard components include:
 
